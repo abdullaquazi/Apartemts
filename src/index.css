@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  --color-ivory: #F7F9FC;
+  --color-sand: #E9EFF7;
+  --color-charcoal: #0F2138;
+  --color-charcoal-soft: #162C47;
+  --color-footer: #0A1626;
+  --color-champagne: #6FA3D2;
+  --color-bronze: #25588A;
+  --color-hairline: #D6E0EC;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+    background-color: #F7F9FC;
+    color: #0F2138;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-sans);
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-display);
+}
+
+.font-ui {
+  font-family: var(--font-sans);
+}
+
+.font-copy {
+  font-family: var(--font-body);
+}
